@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 24" width="1000" height="24">
+<defs><linearGradient id="g" x1="0" x2="1" spreadMethod="reflect">
+  <stop offset="0" stop-color="#a78bfa" stop-opacity="0"/><stop offset=".3" stop-color="#a78bfa"/>
+  <stop offset=".5" stop-color="#f472b6"/><stop offset=".7" stop-color="#22d3ee"/><stop offset="1" stop-color="#22d3ee" stop-opacity="0"/>
+</linearGradient></defs>
+<style>.dot { animation: slide 5s ease-in-out infinite alternate; } @keyframes slide { from { transform: translateX(120px) } to { transform: translateX(880px) } }</style>
+<rect x="0" y="11" width="1000" height="2" rx="1" fill="url(#g)"/>
+<circle class="dot" cx="0" cy="12" r="4" fill="#f472b6"><animate attributeName="r" values="3;5;3" dur="1.6s" repeatCount="indefinite"/></circle>
+</svg>
