@@ -42,10 +42,7 @@ Most of my days are still spent writing code. Engineering teams, architecture an
 
 </details>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg">
-  <img alt="" src="assets/divider-light.svg" width="100%">
-</picture>
+<br>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/backlnd/">LinkedIn</a> ·
