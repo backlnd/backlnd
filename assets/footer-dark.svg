@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 170" width="1000" height="170" role="img" aria-label="thanks for stopping by ✦">
+<style>
+  .w { animation: flow linear infinite; } .w.r { animation-direction: reverse; }
+  @keyframes flow { to { transform: translateX(-1000px); } }
+  .t { animation: float 4s ease-in-out infinite; }
+  @keyframes float { 50% { transform: translateY(-5px); } }
+</style>
+<defs>
+  <linearGradient id="fg" x1="0" x2="1"><stop offset="0" stop-color="#a78bfa"/><stop offset=".5" stop-color="#f472b6"/><stop offset="1" stop-color="#22d3ee"/></linearGradient>
+  <linearGradient id="wa" x1="0" x2="1"><stop offset="0" stop-color="#22d3ee"/><stop offset=".5" stop-color="#a78bfa"/><stop offset="1" stop-color="#f472b6"/></linearGradient>
+  <linearGradient id="wb" x1="0" x2="1"><stop offset="0" stop-color="#f472b6"/><stop offset=".5" stop-color="#22d3ee"/><stop offset="1" stop-color="#a78bfa"/></linearGradient>
+  <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1"><stop offset=".45" stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity=".35"/></linearGradient>
+  <mask id="m"><rect width="1000" height="170" fill="url(#fade)"/></mask>
+</defs>
+<g class="t"><text x="500.0" y="46" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, 'Cascadia Mono', 'DejaVu Sans Mono', monospace" font-size="18" letter-spacing="2" fill="url(#fg)">thanks for stopping by ✦</text></g>
+<g mask="url(#m)">
+<path class="w r" style="animation-duration:18s" d="M0 100 C100.0 88 300.0 112 400 100 C500.0 88 700.0 112 800 100 C900.0 88 1100.0 112 1200 100 C1300.0 88 1500.0 112 1600 100 C1700.0 88 1900.0 112 2000 100 V170 H0 Z" fill="url(#wa)" fill-opacity=".28"/>
+<path class="w" style="animation-duration:12s" d="M0 114 C125.0 99 375.0 129 500 114 C625.0 99 875.0 129 1000 114 C1125.0 99 1375.0 129 1500 114 C1625.0 99 1875.0 129 2000 114 V170 H0 Z" fill="url(#fg)" fill-opacity=".38"/>
+<path class="w" style="animation-duration:9s" d="M0 130 C62.5 120 187.5 140 250 130 C312.5 120 437.5 140 500 130 C562.5 120 687.5 140 750 130 C812.5 120 937.5 140 1000 130 C1062.5 120 1187.5 140 1250 130 C1312.5 120 1437.5 140 1500 130 C1562.5 120 1687.5 140 1750 130 C1812.5 120 1937.5 140 2000 130 V170 H0 Z" fill="url(#wb)" fill-opacity=".55"/>
+</g>
+</svg>
